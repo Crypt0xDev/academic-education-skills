@@ -1,0 +1,33 @@
+{
+  "name": "academic-education-skills",
+  "description": "Academic support for teachers and students: lesson planning and assessment aligned to Peru's CNEB, rubrics, exams, UDL materials, academic writing and research, and subject tutors for mathematics, physics, chemistry, biology, programming, computer networks and linguistics, plus study planning.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Crypt0xDev",
+    "url": "https://github.com/Crypt0xDev"
+  },
+  "homepage": "https://github.com/Crypt0xDev/academic-education-skills",
+  "repository": "https://github.com/Crypt0xDev/academic-education-skills",
+  "license": "MIT",
+  "keywords": [
+    "education",
+    "academic",
+    "teaching",
+    "tutoring",
+    "lesson-planning",
+    "assessment",
+    "rubrics",
+    "academic-writing",
+    "research",
+    "mathematics",
+    "physics",
+    "chemistry",
+    "biology",
+    "programming",
+    "computer-networks",
+    "linguistics",
+    "study-planning",
+    "cneb",
+    "educación"
+  ]
+}

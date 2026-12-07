@@ -1,0 +1,15 @@
+{
+  "name": "academic-education-skills",
+  "owner": {
+    "name": "Crypt0xDev",
+    "url": "https://github.com/Crypt0xDev"
+  },
+  "plugins": [
+    {
+      "name": "academic-education-skills",
+      "source": "./",
+      "description": "20 skills. Academic support for teachers and students: lesson planning and assessment aligned to Peru's CNEB, rubrics, exams, UDL materials, academic writing and research, and subject tutors for mathematics, physics, chemistry, biology, programming, computer networks and linguistics, plus study planning."
+    }
+  ],
+  "description": "20 skills. Academic support for teachers and students: lesson planning and assessment aligned to Peru's CNEB, rubrics, exams, UDL materials, academic writing and research, and subject tutors for mathematics, physics, chemistry, biology, programming, computer networks and linguistics, plus study planning."
+}
